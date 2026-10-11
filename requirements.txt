@@ -1,0 +1,6 @@
+pip install opencv-python>=4.8.0 numpy>=1.24.0 --retries 10 --timeout 10
+pip install paddlepaddle>=2.5.0 paddleocr>=2.7.0 --retries 10 --timeout 10
+pip install ffmpeg-python>=0.2.0 --retries 10 --timeout 10
+pip install scipy>=1.11.0 --retries 10 --timeout 10
+pip install pandas>=2.0.0 --retries 10 --timeout 10
+
